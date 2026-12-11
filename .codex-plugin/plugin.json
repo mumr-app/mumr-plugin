@@ -1,7 +1,7 @@
 {
   "name": "mumr",
-  "version": "1.0.0",
-  "description": "Start and stop Mumr meeting recordings on your Mac, and read the meetings Mumr saved there, from an assistant that has a shell on that Mac. Needs Mumr for Mac.",
+  "version": "1.1.0",
+  "description": "Start and stop Mumr meeting recordings on your Mac, read the meetings Mumr saved there (transcripts, summaries, chats, the recording in progress), and prepare for the next one, from an assistant that has a shell on that Mac. Needs Mumr for Mac.",
   "author": {
     "name": "Mumr",
     "email": "hello@mumr.app",
@@ -22,13 +22,15 @@
   "interface": {
     "displayName": "Mumr",
     "shortDescription": "Start Mumr from your assistant",
-    "longDescription": "Ask the assistant to start or stop a Mumr recording, open a meeting in Mumr, or answer questions from the meetings Mumr saved on your Mac. Runs only in threads that run locally on a Mac with Mumr installed.",
+    "longDescription": "Ask the assistant to start or stop a Mumr recording, open a meeting in Mumr, answer questions from the meetings Mumr saved on your Mac (the one being recorded included), or write prep notes for your next meeting. Runs only in threads that run locally on a Mac with Mumr installed.",
     "developerName": "Mumr",
     "category": "Productivity",
     "capabilities": [
       "Start and stop Mumr recordings on your Mac",
       "Open a meeting or the Mumr window",
-      "Answer questions from saved Mumr meetings"
+      "Answer questions from saved Mumr meetings and their chats",
+      "Read the meeting being recorded now",
+      "Write prep notes for your next meeting"
     ],
     "websiteURL": "https://mumr.app/plugin",
     "supportURL": "https://mumr.app/contact",
@@ -36,7 +38,8 @@
     "termsOfServiceURL": "https://mumr.app/terms",
     "defaultPrompt": [
       "Start recording this meeting in Mumr.",
-      "What did we decide in my last Mumr meeting?"
+      "What did we decide in my last Mumr meeting?",
+      "Prepare me for my next meeting from my Mumr meetings."
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"

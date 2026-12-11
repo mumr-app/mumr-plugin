@@ -10,7 +10,7 @@
     {
       "name": "mumr",
       "source": "./",
-      "description": "Start and stop Mumr meeting recordings on your Mac, and read the meetings Mumr saved there. Needs Mumr for Mac.",
+      "description": "Start and stop Mumr meeting recordings on your Mac, read the meetings Mumr saved there, and prepare for the next one. Needs Mumr for Mac.",
       "category": "Productivity"
     }
   ]

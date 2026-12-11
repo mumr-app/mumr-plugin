@@ -1,8 +1,8 @@
 {
   "name": "mumr",
   "displayName": "Mumr",
-  "version": "1.0.0",
-  "description": "Start and stop Mumr meeting recordings on your Mac, and read the meetings Mumr saved there, from an assistant that has a shell on that Mac. Needs Mumr for Mac.",
+  "version": "1.1.0",
+  "description": "Start and stop Mumr meeting recordings on your Mac, read the meetings Mumr saved there (transcripts, summaries, chats, the recording in progress), and prepare for the next one, from an assistant that has a shell on that Mac. Needs Mumr for Mac.",
   "author": {
     "name": "Mumr",
     "email": "hello@mumr.app",
@@ -11,7 +11,13 @@
   "homepage": "https://mumr.app/plugin",
   "repository": "https://github.com/mumr-app/mumr-plugin",
   "license": "MIT",
-  "keywords": ["mumr", "meetings", "meeting recorder", "transcripts", "macos"],
+  "keywords": [
+    "mumr",
+    "meetings",
+    "meeting recorder",
+    "transcripts",
+    "macos"
+  ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://mumr.app/plugin",
   "supportUrl": "https://mumr.app/contact",
